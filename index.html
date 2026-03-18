@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASA State Legislative Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ASA State Legislative Tracker</h1>
+    <p class="subtitle">Americans for Safe Aerospace &mdash; Monitoring UAP &amp; Airspace Anomaly Reporting Legislation Nationwide</p>
+  </header>
+
+  <main>
+    <section class="stats" id="stats"></section>
+
+    <section class="controls">
+      <input type="text" id="search" placeholder="Search by state or bill number&hellip;" aria-label="Search bills">
+      <select id="status-filter" aria-label="Filter by status">
+        <option value="">All Statuses</option>
+        <option value="Introduced">Introduced</option>
+        <option value="Committee">Committee</option>
+        <option value="Passed">Passed</option>
+        <option value="Signed">Signed</option>
+        <option value="Dead">Dead</option>
+      </select>
+      <button id="export-csv">Export CSV</button>
+    </section>
+
+    <div class="table-wrap">
+      <table id="bills-table">
+        <thead>
+          <tr>
+            <th>State</th>
+            <th>Bill Number</th>
+            <th>Title</th>
+            <th>Status</th>
+            <th>Last Updated</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody id="bills-body"></tbody>
+      </table>
+    </div>
+
+    <p class="disclaimer">Data compiled by Americans for Safe Aerospace, a 501(c)(3) nonprofit dedicated to aviation safety and transparency. This tracker is for informational purposes only.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
